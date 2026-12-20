@@ -48,8 +48,8 @@ export const Route = createFileRoute("/readiness/$slug")({
   head: ({ loaderData }) => {
     const r = loaderData?.record;
     const title = r
-      ? `${r.school.name} — Tech Readiness | Nextwave`
-      : "School Tech Readiness — Nextwave";
+      ? `${r.school.name}, Tech Readiness | Nextwave`
+      : "School Tech Readiness, Nextwave";
     const desc = r
       ? `${r.school.name} (${r.school.lga}) scored ${r.assessment.totalScore}/100 on the Nextwave School Tech Readiness Index.`
       : "A school's technology-readiness profile from the Nextwave School Tech Readiness Index.";
@@ -97,7 +97,7 @@ const PROGRAM_BY_PILLAR: Record<PillarKey, { title: string; text: string }> = {
   },
   students: {
     title: "Bootcamp & NerdHaven",
-    text: "Direct student programmes — the Nextwave Bootcamp and NerdHaven — to build hands-on digital skills.",
+    text: "Direct student programmes, the Nextwave Bootcamp and NerdHaven, to build hands-on digital skills.",
   },
   leadership: {
     title: "ICT planning & governance",
@@ -228,7 +228,7 @@ function ProfileBody({
             <div>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 {tierInfo
-                  ? `A total of ${assessment.totalScore}/100 places this school in the ${tierInfo.label} tier (${tierInfo.min}–${tierInfo.max}). ${tierInfo.blurb}`
+                  ? `A total of ${assessment.totalScore}/100 places this school in the ${tierInfo.label} tier (${tierInfo.min}-${tierInfo.max}). ${tierInfo.blurb}`
                   : "This assessment is not yet scored."}
               </p>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
@@ -237,7 +237,7 @@ function ProfileBody({
             </div>
             <div>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Each of the six pillars is scored 0–4 on written descriptors, then weighted to a
+                Each of the six pillars is scored 0-4 on written descriptors, then weighted to a
                 100-point total. Evidence is graded, and self-reported evidence is capped at 2 of 4
                 so it cannot score as highly as something an assessor verified.
               </p>
@@ -354,13 +354,13 @@ function ProfileBody({
                                 )}
                               </td>
                               <td className="py-2.5 px-3 text-muted-foreground">
-                                {evidence?.label ?? "—"}
+                                {evidence?.label ?? ", "}
                                 {s?.evidenceType === "self_reported" && (
                                   <span className="text-amber-300"> · capped</span>
                                 )}
                               </td>
                               <td className="py-2.5 pl-3 text-right tabular-nums text-white">
-                                {pts !== null ? `${round1(pts)}/${ind.weight}` : "—"}
+                                {pts !== null ? `${round1(pts)}/${ind.weight}` : ", "}
                               </td>
                             </tr>
                           );
@@ -373,7 +373,7 @@ function ProfileBody({
             })}
           </div>
           <p className="mt-5 text-xs text-muted-foreground">
-            Level 0–4: {LEVEL_DESCRIPTORS.map((d) => `${d.score} ${d.label}`).join(" · ")}.
+            Level 0-4: {LEVEL_DESCRIPTORS.map((d) => `${d.score} ${d.label}`).join(" · ")}.
           </p>
         </div>
       </Reveal>
@@ -540,7 +540,7 @@ function ProfileBody({
             <li className="flex gap-2.5">
               <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-glow/70" />
               Student capability is measured through sampled tests and reported only as an aggregate
-              for the school — never individual results, names or identifiable photos.
+              for the school, never individual results, names or identifiable photos.
             </li>
             <li className="flex gap-2.5">
               <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-glow/70" />

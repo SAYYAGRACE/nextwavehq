@@ -95,7 +95,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Nextwave — Empowering Africa's Youth in Deep Tech" },
+      { title: "Nextwave, Empowering Africa's Youth in Deep Tech" },
       {
         name: "description",
         content:
@@ -104,14 +104,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "Nextwave Infotech" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://nextwave.com.ng" },
-      { property: "og:title", content: "Nextwave — Empowering Africa's Youth in Deep Tech" },
+      { property: "og:title", content: "Nextwave, Empowering Africa's Youth in Deep Tech" },
       {
         property: "og:description",
         content:
           "A youth-led deep-tech movement bridging Africa's gap in AI, biotechnology, and digital health, originating from Northern Nigeria.",
       },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Nextwave — Empowering Africa's Youth in Deep Tech" },
+      { name: "twitter:title", content: "Nextwave, Empowering Africa's Youth in Deep Tech" },
       {
         name: "twitter:description",
         content:

@@ -168,7 +168,7 @@ export const PILLARS: PillarDef[] = [
     key: "students",
     label: "Student Capability",
     weight: 20,
-    summary: "What students can actually do. Sampled and aggregated — never individual results.",
+    summary: "What students can actually do. Sampled and aggregated, never individual results.",
     indicators: [
       {
         key: "digital_literacy_test",

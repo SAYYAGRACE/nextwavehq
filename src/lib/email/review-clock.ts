@@ -22,7 +22,7 @@ function toDate(value: string | number | Date | null | undefined): Date | null {
 }
 
 /**
- * The review clock only starts once delivery is confirmed — either the email
+ * The review clock only starts once delivery is confirmed, either the email
  * reached "delivered", or an admin marked the school "contacted by another
  * channel". Until then there is no deadline and no reminders are sent.
  */

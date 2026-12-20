@@ -12,18 +12,18 @@ import { SITE } from "@/lib/site";
 export const Route = createFileRoute("/team")({
   head: () => ({
     meta: [
-      { title: "Team & Leadership — Nextwave" },
+      { title: "Team & Leadership, Nextwave" },
       {
         name: "description",
         content:
           "Meet the strategic minds directing Nextwave's developmental programs, tech advocacy, and operational framework.",
       },
-      { property: "og:title", content: "Executive Leadership & Operations — Nextwave" },
+      { property: "og:title", content: "Executive Leadership & Operations, Nextwave" },
       { property: "og:description", content: "The leadership team behind Nextwave." },
       { property: "og:url", content: "https://nextwave.com.ng/team" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Executive Leadership & Operations — Nextwave" },
+      { name: "twitter:title", content: "Executive Leadership & Operations, Nextwave" },
       { name: "twitter:description", content: "The leadership team behind Nextwave." },
       { name: "twitter:image", content: "https://nextwave.com.ng/og.jpg" },
     ],
@@ -62,7 +62,7 @@ function TeamPage() {
             </h1>
             <p className="mt-6 text-base sm:text-lg text-muted-foreground max-w-2xl leading-relaxed">
               Meet the strategic minds directing Nextwave's developmental programs, tech advocacy,
-              and operational framework. The movement is built and governed from the ground up — in
+              and operational framework. The movement is built and governed from the ground up, in
               Northern Nigeria.
             </p>
           </Reveal>

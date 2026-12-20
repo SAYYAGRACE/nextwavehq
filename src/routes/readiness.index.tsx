@@ -94,7 +94,7 @@ export const Route = createFileRoute("/readiness/")({
   },
   head: () => ({
     meta: [
-      { title: "School Tech Readiness Index — Nextwave" },
+      { title: "School Tech Readiness Index, Nextwave" },
       {
         name: "description",
         content:
@@ -104,7 +104,7 @@ export const Route = createFileRoute("/readiness/")({
       {
         property: "og:description",
         content:
-          "Public data on how ready Northern Nigeria's schools are for technology — by school, pillar and LGA.",
+          "Public data on how ready Northern Nigeria's schools are for technology, by school, pillar and LGA.",
       },
       { property: "og:url", content: "https://nextwave.com.ng/readiness" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
@@ -113,7 +113,7 @@ export const Route = createFileRoute("/readiness/")({
       {
         name: "twitter:description",
         content:
-          "Public data on how ready Northern Nigeria's schools are for technology — by school, pillar and LGA.",
+          "Public data on how ready Northern Nigeria's schools are for technology, by school, pillar and LGA.",
       },
       { name: "twitter:image", content: "https://nextwave.com.ng/og.jpg" },
     ],
@@ -328,7 +328,7 @@ function ReadinessDashboard() {
                   </h2>
                   <p className="mt-3 text-sm text-muted-foreground max-w-2xl">
                     Every assessed school that has agreed to be listed. There is no ranking and no
-                    leaderboard — search, filter and open a school to see its full profile.
+                    leaderboard, search, filter and open a school to see its full profile.
                   </p>
                 </div>
                 <DownloadAggregates stats={stats} tiers={tiers} pillars={pillars} lgas={lgas} />

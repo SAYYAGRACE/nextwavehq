@@ -27,13 +27,13 @@ import { postSubmission } from "@/lib/submit";
 export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
-      { title: "Projects — Nextwave Bootcamp & NerdHaven" },
+      { title: "Projects, Nextwave Bootcamp & NerdHaven" },
       {
         name: "description",
         content:
           "Active initiatives and future infrastructure: The Nextwave Bootcamp and NerdHaven, the borderless digital academy.",
       },
-      { property: "og:title", content: "Projects — Nextwave" },
+      { property: "og:title", content: "Projects, Nextwave" },
       {
         property: "og:description",
         content: "Active initiatives and future infrastructure from Nextwave.",
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/projects")({
       { property: "og:url", content: "https://nextwave.com.ng/projects" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Projects — Nextwave" },
+      { name: "twitter:title", content: "Projects, Nextwave" },
       {
         name: "twitter:description",
         content: "Active initiatives and future infrastructure from Nextwave.",
@@ -57,7 +57,7 @@ export const Route = createFileRoute("/projects")({
           "@type": "Course",
           name: "The Nextwave Bootcamp",
           description:
-            "A high-impact, metrics-driven pipeline transforming local technical talent into high-performing industry engineering assets — operating live in Kaduna.",
+            "A high-impact, metrics-driven pipeline transforming local technical talent into high-performing industry engineering assets, operating live in Kaduna.",
           provider: {
             "@type": "Organization",
             name: "Nextwave Infotech",
@@ -70,7 +70,7 @@ export const Route = createFileRoute("/projects")({
           hasCourseInstance: {
             "@type": "CourseInstance",
             courseMode: "offline",
-            courseWorkload: "Full program — 4 phases",
+            courseWorkload: "Full program, 4 phases",
           },
         }),
       },

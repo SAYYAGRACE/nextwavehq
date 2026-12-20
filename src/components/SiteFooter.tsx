@@ -18,7 +18,7 @@ export function SiteFooter() {
             </div>
             <p className="mt-4 text-sm text-muted-foreground max-w-sm leading-relaxed">
               A youth-led deep-tech movement bridging Africa's technological gap in AI,
-              biotechnology, and digital health — originating from Northern Nigeria.
+              biotechnology, and digital health, originating from Northern Nigeria.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {SITE.phone.whatsapp && (
@@ -106,7 +106,7 @@ export function SiteFooter() {
         <div className="mt-14 pt-8 border-t border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex flex-col sm:flex-row sm:items-center gap-x-4 gap-y-2">
             <p className="text-xs text-muted-foreground">
-              © 2024–2026 {SITE.legalName}. All rights reserved.
+              © 2024-2026 {SITE.legalName}. All rights reserved.
             </p>
             <div className="flex items-center gap-4 text-xs">
               <Link

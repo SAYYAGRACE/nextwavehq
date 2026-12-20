@@ -54,13 +54,13 @@ import { getStats } from "@/lib/readiness/store";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nextwave — Empowering Africa's Youth in Deep Tech" },
+      { title: "Nextwave, Empowering Africa's Youth in Deep Tech" },
       {
         name: "description",
         content:
           "A strategic, youth-driven ecosystem positioning Africa at the forefront of AI, biotechnology, and digital health innovation, beginning from Northern Nigeria.",
       },
-      { property: "og:title", content: "Nextwave — Empowering Africa's Youth in Deep Tech" },
+      { property: "og:title", content: "Nextwave, Empowering Africa's Youth in Deep Tech" },
       {
         property: "og:description",
         content:
@@ -74,7 +74,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Nextwave — Empowering Africa's Youth in Deep Tech",
+        content: "Nextwave, Empowering Africa's Youth in Deep Tech",
       },
       {
         name: "twitter:description",
@@ -105,7 +105,7 @@ export const Route = createFileRoute("/")({
           name: "Nextwave Infotech",
           url: "https://nextwave.com.ng",
           description:
-            "A youth-led deep-tech movement bridging Africa's gap in AI, biotechnology, and digital health — originating from Northern Nigeria.",
+            "A youth-led deep-tech movement bridging Africa's gap in AI, biotechnology, and digital health, originating from Northern Nigeria.",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Kaduna",
@@ -289,7 +289,7 @@ const CHALLENGES = [
   {
     icon: Building2,
     title: "Infra built elsewhere",
-    body: "Policy, data, and health infrastructure get architected abroad — we exist to build them here, on the ground, from first principles.",
+    body: "Policy, data, and health infrastructure get architected abroad, we exist to build them here, on the ground, from first principles.",
   },
 ];
 
@@ -308,7 +308,7 @@ function ChallengeSection() {
               </h2>
               <p className="mt-4 max-w-2xl text-muted-foreground leading-relaxed">
                 Every frontier technology creates two kinds of societies: the architects and the
-                consumers. Nextwave is our continent's answer — a deliberate, team-built pathway
+                consumers. Nextwave is our continent's answer, a deliberate, team-built pathway
                 from raw talent to world-class engineering.
               </p>
               <Link
@@ -385,7 +385,7 @@ function FocusAreas() {
               Three verticals. <span className="gradient-text">One continental thesis.</span>
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground leading-relaxed">
-              We operate where research, advocacy, and engineering converge — building the
+              We operate where research, advocacy, and engineering converge, building the
               structural scaffolding for Africa's deep-tech century.
             </p>
           </div>
@@ -485,7 +485,7 @@ function ReadinessSection() {
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground leading-relaxed">
               The Nextwave School Tech Readiness Index (NTRI) scores each school out of 100 across
-              six pillars — power, devices, connectivity, curriculum, student capability and
+              six pillars, power, devices, connectivity, curriculum, student capability and
               leadership. Explore published results by school, pillar and LGA.
             </p>
           </div>
@@ -546,12 +546,12 @@ const TENETS = [
   {
     icon: Trophy,
     title: "Merit before access",
-    body: "Talent is everywhere — opportunity is not. We identify exceptional logical minds early and route them through a transparent, merit-first pipeline.",
+    body: "Talent is everywhere, opportunity is not. We identify exceptional logical minds early and route them through a transparent, merit-first pipeline.",
   },
   {
     icon: Globe2,
     title: "Borders as UI, not walls",
-    body: "Nextwave is a borderless academy. Our programs extend across communities — reaching learners wherever they choose to engage.",
+    body: "Nextwave is a borderless academy. Our programs extend across communities, reaching learners wherever they choose to engage.",
   },
   {
     icon: Layers,
@@ -834,7 +834,7 @@ function NerdHaven() {
           </form>
           {state === "ok" && (
             <p className="relative mt-3 text-sm text-brand-glow flex items-center gap-2">
-              <CheckCircle2 className="h-4 w-4" /> You're on the list — confirmation will arrive
+              <CheckCircle2 className="h-4 w-4" /> You're on the list, confirmation will arrive
               shortly.
             </p>
           )}
@@ -855,7 +855,7 @@ function NerdHaven() {
 const FAQS = [
   {
     q: "Who is Nextwave for?",
-    a: "Young learners, educators, partner companies, and organizations across Nigeria — especially Northern Nigeria — who want to be part of Africa's deep-tech future. We work across schools, universities, and industry.",
+    a: "Young learners, educators, partner companies, and organizations across Nigeria, especially Northern Nigeria, who want to be part of Africa's deep-tech future. We work across schools, universities, and industry.",
   },
   {
     q: "How does the Nextwave Bootcamp work?",
@@ -863,7 +863,7 @@ const FAQS = [
   },
   {
     q: "What is NerdHaven?",
-    a: "NerdHaven is Nextwave's upcoming borderless digital academy — a learning platform with three tracks spanning foundations, specializations, and business-oriented growth skills. Join the waitlist to secure early access.",
+    a: "NerdHaven is Nextwave's upcoming borderless digital academy, a learning platform with three tracks spanning foundations, specializations, and business-oriented growth skills. Join the waitlist to secure early access.",
   },
   {
     q: "How can my company become a Partner Host Company?",
@@ -929,7 +929,7 @@ function CtaBand() {
               </h2>
               <p className="mx-auto mt-4 max-w-2xl text-muted-foreground leading-relaxed">
                 Whether you're a learner, a partner host company, or an organization aligned with
-                our mission — there's a seat at the table.
+                our mission, there's a seat at the table.
               </p>
               <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
                 <Magnetic strength={0.3}>

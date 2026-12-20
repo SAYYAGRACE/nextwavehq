@@ -31,13 +31,13 @@ export const Route = createFileRoute("/contact")({
   }),
   head: () => ({
     meta: [
-      { title: "Contact — Establish Strategic Contact with Nextwave" },
+      { title: "Contact, Establish Strategic Contact with Nextwave" },
       {
         name: "description",
         content:
           "Reach out to the Nextwave operations team for partnerships, talent programs, or corporate alignment.",
       },
-      { property: "og:title", content: "Contact — Nextwave" },
+      { property: "og:title", content: "Contact, Nextwave" },
       {
         property: "og:description",
         content: "Establish strategic contact with the Nextwave operations team.",
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/contact")({
       { property: "og:url", content: "https://nextwave.com.ng/contact" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Contact — Nextwave" },
+      { name: "twitter:title", content: "Contact, Nextwave" },
       {
         name: "twitter:description",
         content: "Establish strategic contact with the Nextwave operations team.",
@@ -240,7 +240,7 @@ function ContactPage() {
                     </div>
                   </div>
                 </SpotlightCard>
-                {SITE.phone.display !== "TBD — add WhatsApp/phone" && (
+                {SITE.phone.display !== "TBD, add WhatsApp/phone" && (
                   <SpotlightCard className="glass relative rounded-2xl p-5">
                     <span
                       aria-hidden
@@ -487,7 +487,7 @@ function ContactPage() {
                 {
                   icon: Reply,
                   t: "We reply",
-                  v: "You receive a direct response from the team — generally within a few business days.",
+                  v: "You receive a direct response from the team, generally within a few business days.",
                 },
                 {
                   icon: Sparkles,

@@ -9,13 +9,13 @@ import { SITE } from "@/lib/site";
 export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
-      { title: "Terms of Service — Nextwave Infotech" },
+      { title: "Terms of Service, Nextwave Infotech" },
       {
         name: "description",
         content:
           "The terms that govern your use of the Nextwave Infotech website and participation in our programs.",
       },
-      { property: "og:title", content: "Terms of Service — Nextwave Infotech" },
+      { property: "og:title", content: "Terms of Service, Nextwave Infotech" },
       {
         property: "og:description",
         content: "The terms that govern your use of nextwave.com.ng.",
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/terms")({
       { property: "og:url", content: "https://nextwave.com.ng/terms" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Terms of Service — Nextwave Infotech" },
+      { name: "twitter:title", content: "Terms of Service, Nextwave Infotech" },
       {
         name: "twitter:description",
         content: "The terms that govern your use of nextwave.com.ng.",

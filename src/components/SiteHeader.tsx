@@ -64,7 +64,7 @@ export function SiteHeader() {
             Remote SIWES is coming soon
           </span>
           <span className="hidden text-[12px] text-muted-foreground/80 sm:inline">
-            — stay tuned
+           , stay tuned
           </span>
         </div>
       </div>

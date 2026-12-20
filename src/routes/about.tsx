@@ -12,13 +12,13 @@ import { BrainCircuit, Building2, Compass, MapPin, Scale } from "lucide-react";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — The Nextwave Movement" },
+      { title: "About, The Nextwave Movement" },
       {
         name: "description",
         content:
           "A passionate collective positioning Africa at the forefront of emerging technologies, rooted in Northern Nigeria.",
       },
-      { property: "og:title", content: "About — The Nextwave Movement" },
+      { property: "og:title", content: "About, The Nextwave Movement" },
       {
         property: "og:description",
         content: "Bridging the gap between formal education and cutting-edge industry demands.",
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/about")({
       { property: "og:url", content: "https://nextwave.com.ng/about" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "About — The Nextwave Movement" },
+      { name: "twitter:title", content: "About, The Nextwave Movement" },
       {
         name: "twitter:description",
         content: "Bridging the gap between formal education and cutting-edge industry demands.",
@@ -47,7 +47,7 @@ const DRIVES = [
   {
     icon: Building2,
     title: "Engineer real infrastructure",
-    body: "From AI systems to digital-health frameworks, we build the stack — not just the people for it.",
+    body: "From AI systems to digital-health frameworks, we build the stack, not just the people for it.",
   },
   {
     icon: Scale,
@@ -81,8 +81,8 @@ function AboutPage() {
                 <span className="gradient-text">emerging technologies.</span>
               </h2>
               <p className="mt-4 max-w-2xl text-base sm:text-lg leading-relaxed text-muted-foreground">
-                Nextwave is structured to ensure the African continent is an active architect —
-                rather than a passive consumer — of the global deep-tech revolution. By building
+                Nextwave is structured to ensure the African continent is an active architect , 
+                rather than a passive consumer, of the global deep-tech revolution. By building
                 grassroots infrastructure, training exceptional analytical minds, and influencing
                 digital health and AI policies, we are shifting the paradigm of tech literacy
                 starting from Northern Nigeria.
@@ -93,7 +93,7 @@ function AboutPage() {
           <Reveal delay={160}>
             <blockquote className="relative mt-10 max-w-3xl rounded-2xl border border-hairline bg-white/[0.02] px-6 py-7 sm:px-9 sm:py-9 overflow-hidden">
               <p className="relative text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-white leading-snug">
-                "Africa must architect the deep-tech century — not merely consume it."
+                "Africa must architect the deep-tech century, not merely consume it."
               </p>
               <footer className="relative mt-5 text-xs tracking-widest uppercase text-muted-foreground">
                 The Nextwave Thesis
@@ -113,7 +113,7 @@ function AboutPage() {
                       Founded &amp; Rooted in Northern Nigeria
                     </h3>
                     <p className="mt-3 text-muted-foreground leading-relaxed">
-                      Driving systemic change from regional technology hubs — building outward from
+                      Driving systemic change from regional technology hubs, building outward from
                       Kaduna State to the continent.
                     </p>
                   </div>

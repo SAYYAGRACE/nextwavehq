@@ -8,7 +8,7 @@ import {
 } from "./scoring";
 import type { IndicatorScore } from "./types";
 
-describe("tierForTotal — boundaries at each threshold", () => {
+describe("tierForTotal, boundaries at each threshold", () => {
   const cases: [number, string][] = [
     [0, "foundational"],
     [24, "foundational"],
@@ -35,7 +35,7 @@ describe("tierForTotal — boundaries at each threshold", () => {
   });
 });
 
-describe("indicatorPoints — (score / 4) * weight", () => {
+describe("indicatorPoints, (score / 4) * weight", () => {
   it("gives full weight at a score of 4", () => {
     expect(indicatorPoints(4, 8, "observed")).toBe(8);
   });

@@ -11,35 +11,35 @@ import { TiltCard } from "./TiltCard";
 const PHOTOS = [
   {
     src: session01,
-    alt: "Nextwave Bootcamp session in motion — Kaduna",
+    alt: "Nextwave Bootcamp session in motion, Kaduna",
     w: 1280,
     h: 960,
     span: "",
   },
   {
     src: session02,
-    alt: "Nextwave Bootcamp — students at work, Kaduna",
+    alt: "Nextwave Bootcamp, students at work, Kaduna",
     w: 960,
     h: 1280,
     span: "",
   },
   {
     src: session03,
-    alt: "Nextwave Bootcamp classroom — Kaduna",
+    alt: "Nextwave Bootcamp classroom, Kaduna",
     w: 1280,
     h: 864,
     span: "sm:col-span-2 lg:col-span-1",
   },
   {
     src: session04,
-    alt: "Nextwave Bootcamp live session in motion — Kaduna",
+    alt: "Nextwave Bootcamp live session in motion, Kaduna",
     w: 698,
     h: 1080,
     span: "",
   },
   {
     src: session05,
-    alt: "Nextwave Bootcamp students fully engaged — Kaduna",
+    alt: "Nextwave Bootcamp students fully engaged, Kaduna",
     w: 726,
     h: 1080,
     span: "sm:col-span-2 lg:col-span-1",
@@ -73,7 +73,7 @@ export function SessionGallery() {
 
   return (
     <div>
-      <h3 className="text-lg font-semibold text-white mb-5">Inside the movement — right now.</h3>
+      <h3 className="text-lg font-semibold text-white mb-5">Inside the movement, right now.</h3>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {PHOTOS.map((p, i) => (
           <Reveal key={p.src} delay={i * 80} className={p.span || ""}>

@@ -12,7 +12,7 @@ import type {
 } from "./types";
 
 /**
- * SAMPLE DATA — clearly fake demo schools used to review the dashboard before
+ * SAMPLE DATA, clearly fake demo schools used to review the dashboard before
  * live assessments exist. Never present as real. Remove by setting
  * SAMPLE_DATA_ENABLED = false in store.ts (a single flag).
  */

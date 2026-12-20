@@ -129,12 +129,12 @@ export const CONTENT: Item[] = [
   { k: "h2", t: "The Hard Numbers Behind the Divide" },
   {
     k: "p",
-    t: "This digital deficit is not a matter of subjective opinion—it is an empirical reality documented across multiple national and international data points. According to the United Nations Children's Fund (UNICEF) Multiple Indicator Cluster Surveys (MICS), **only about 7% of Nigerian youth aged 15 to 24 possess foundational ICT skills**—such as manipulating a basic spreadsheet, creating digital presentations, or writing simple computer programs.",
+    t: "This digital deficit is not a matter of subjective opinion, it is an empirical reality documented across multiple national and international data points. According to the United Nations Children's Fund (UNICEF) Multiple Indicator Cluster Surveys (MICS), **only about 7% of Nigerian youth aged 15 to 24 possess foundational ICT skills**, such as manipulating a basic spreadsheet, creating digital presentations, or writing simple computer programs.",
   },
   {
     k: "stat",
     rows: [
-      ["Nigerian youth (15–24) with basic ICT skills (UNICEF/MICS)", "~7%"],
+      ["Nigerian youth (15-24) with basic ICT skills (UNICEF/MICS)", "~7%"],
       ["Share of national out-of-school children located in the North", ">60%"],
       ["North-East out-of-school rate (highest regional average)", "33%"],
       ["Northern adolescent girls owning a mobile device", "~18%"],
@@ -160,7 +160,7 @@ export const CONTENT: Item[] = [
   },
   {
     k: "p",
-    t: "At NextWave Infotech, when we evaluate candidates for technical roles—even those holding university degrees in Computer Science—we regularly encounter graduates who cannot perform standard technical tasks. They can write down the definition of an algorithm because that is how they were evaluated. But place them in front of a development environment, ask them to query a database, or set up a local network, and they are completely stranded.",
+    t: "At NextWave Infotech, when we evaluate candidates for technical roles, even those holding university degrees in Computer Science, we regularly encounter graduates who cannot perform standard technical tasks. They can write down the definition of an algorithm because that is how they were evaluated. But place them in front of a development environment, ask them to query a database, or set up a local network, and they are completely stranded.",
   },
   {
     k: "ul",
@@ -173,7 +173,7 @@ export const CONTENT: Item[] = [
   { k: "h3", t: "2. Acute Infrastructure Collapse" },
   {
     k: "p",
-    t: "Practical digital education requires consistent power and internet connectivity—two resources in severe short supply across the region. Over 80% of rural and suburban public schools in Northern Nigeria lack reliable access to the electrical grid. Where computer laboratories exist on paper, they frequently sit locked, filled with obsolete, dust-covered hardware that lacks the power supply needed to run.",
+    t: "Practical digital education requires consistent power and internet connectivity, two resources in severe short supply across the region. Over 80% of rural and suburban public schools in Northern Nigeria lack reliable access to the electrical grid. Where computer laboratories exist on paper, they frequently sit locked, filled with obsolete, dust-covered hardware that lacks the power supply needed to run.",
   },
   { k: "h3", t: "3. Educator Capability Deficit" },
   {
@@ -229,7 +229,7 @@ export const LOCAL_ARTICLE: NewsArticle = {
     '"We Are Modernizing Theoretical Illiteracy": How Northern Nigeria\u2019s Technological Education Deficit Threatens Its Future',
   slug: LOCAL_ARTICLE_SLUG,
   excerpt:
-    "NextWave Infotech CEO Muhammad Khalifa warns that Northern Nigeria's theoretical approach to computer education is graduating youth with no practical digital skills — and sets out a three-point plan to fix it.",
+    "NextWave Infotech CEO Muhammad Khalifa warns that Northern Nigeria's theoretical approach to computer education is graduating youth with no practical digital skills, and sets out a three-point plan to fix it.",
   category: "Education",
   publishedAt: "2026-10-16T00:00:00Z",
   image: null,
@@ -250,12 +250,12 @@ export const NTRI_CONTENT: Item[] = [
   },
   {
     k: "p",
-    t: "Today we are publishing the Nextwave School Tech Readiness Index (NTRI) — a public, evidence-based measure of how ready schools in Kaduna State are to teach and use technology. It is built so that schools, funders, government and parents can finally see the reality on the ground, school by school, and act on it.",
+    t: "Today we are publishing the Nextwave School Tech Readiness Index (NTRI), a public, evidence-based measure of how ready schools in Kaduna State are to teach and use technology. It is built so that schools, funders, government and parents can finally see the reality on the ground, school by school, and act on it.",
   },
   { k: "h2", t: "Why we built the index" },
   {
     k: "p",
-    t: "Northern Nigeria's tech education crisis is well documented — but documentation is not the same as measurement. Without a shared, comparable baseline, support becomes guesswork: computers are donated to schools that cannot power them, while schools with working labs are overlooked. The NTRI replaces guesswork with a consistent, inspectable score.",
+    t: "Northern Nigeria's tech education crisis is well documented, but documentation is not the same as measurement. Without a shared, comparable baseline, support becomes guesswork: computers are donated to schools that cannot power them, while schools with working labs are overlooked. The NTRI replaces guesswork with a consistent, inspectable score.",
   },
   {
     k: "quote",
@@ -269,12 +269,12 @@ export const NTRI_CONTENT: Item[] = [
   {
     k: "ul",
     items: [
-      "**Power & Infrastructure** — grid reliability, backup power and a secure equipment room.",
-      "**Devices & Labs** — devices per student, functionality and lab access.",
-      "**Connectivity** — on-site internet, measured speed and who can get online.",
-      "**Curriculum & Teachers** — ICT on the timetable, teacher digital skills and trained ICT staff.",
-      "**Student Capability** — sampled baseline digital-literacy and aptitude tests.",
-      "**Leadership & Sustainability** — a written ICT plan, maintenance budget and safeguarding policy.",
+      "**Power & Infrastructure**, grid reliability, backup power and a secure equipment room.",
+      "**Devices & Labs**, devices per student, functionality and lab access.",
+      "**Connectivity**, on-site internet, measured speed and who can get online.",
+      "**Curriculum & Teachers**, ICT on the timetable, teacher digital skills and trained ICT staff.",
+      "**Student Capability**, sampled baseline digital-literacy and aptitude tests.",
+      "**Leadership & Sustainability**, a written ICT plan, maintenance budget and safeguarding policy.",
     ],
   },
   { k: "h2", t: "How the scoring works" },
@@ -283,7 +283,7 @@ export const NTRI_CONTENT: Item[] = [
     items: [
       "**Two independent assessors** visit and score each school separately.",
       "Where scores differ by more than one point, assessors **reconcile with a written note** before submission.",
-      "**Evidence is graded** — observed, measured, documentary or self-reported — and self-reported evidence is capped at 2 of 4 points so it can never score as highly as a verified result.",
+      "**Evidence is graded**, observed, measured, documentary or self-reported, and self-reported evidence is capped at 2 of 4 points so it can never score as highly as a verified result.",
       "The school gets a secure link to **review the result** and request corrections within 14 days.",
       "Results are published **only with the school's consent**, and a school can ask to be removed at any time.",
     ],
@@ -300,7 +300,7 @@ export const NTRI_CONTENT: Item[] = [
   { k: "h2", t: "Privacy comes first" },
   {
     k: "p",
-    t: "Student data is the most sensitive part of this work, so we treat it that way. Capability is measured through sampled tests and reported only as an aggregate for the whole school — no names, no individual results and no identifiable photos of minors are ever stored or published. Consent is recorded, LGAs with fewer than five assessed schools are not scored, and declined schools never appear.",
+    t: "Student data is the most sensitive part of this work, so we treat it that way. Capability is measured through sampled tests and reported only as an aggregate for the whole school, no names, no individual results and no identifiable photos of minors are ever stored or published. Consent is recorded, LGAs with fewer than five assessed schools are not scored, and declined schools never appear.",
   },
   {
     k: "p",
@@ -318,7 +318,7 @@ export const NTRI_ARTICLE: NewsArticle = {
   title: "Introducing the Nextwave School Tech Readiness Index (NTRI)",
   slug: NTRI_ARTICLE_SLUG,
   excerpt:
-    "A public, evidence-based index of how ready schools in Kaduna State are to teach and use technology — scored on six pillars by independent assessors and published only with each school's consent.",
+    "A public, evidence-based index of how ready schools in Kaduna State are to teach and use technology, scored on six pillars by independent assessors and published only with each school's consent.",
   category: "Readiness",
   publishedAt: "2026-10-17T00:00:00Z",
   image: null,
@@ -399,7 +399,7 @@ export const VALUE_GAP_CONTENT: Item[] = [
   },
   {
     k: "quote",
-    t: "How can this be done, you may ask? Well, one could start from school. Seize every opportunity that requires parents to come to their children's schools — PTA meetings, award and prize presentation events — and invite a group of tech-savvy children from an academy to showcase something, anything! And let's not forget the CTA! 'Join us! There's something in tech for every single one of you/your children' — boom! FOMO, the desire to have the kid catch up and, ultimately, well... progress.",
+    t: "How can this be done, you may ask? Well, one could start from school. Seize every opportunity that requires parents to come to their children's schools, PTA meetings, award and prize presentation events, and invite a group of tech-savvy children from an academy to showcase something, anything! And let's not forget the CTA! 'Join us! There's something in tech for every single one of you/your children', boom! FOMO, the desire to have the kid catch up and, ultimately, well... progress.",
   },
   { k: "quote", t: "It may be slow, yes, but... motion is still motion." },
   { k: "quote", t: "Thank you!" },
@@ -412,12 +412,12 @@ export const VALUE_GAP_CONTENT: Item[] = [
   { k: "h3", t: "1. In-Person Social Proof over Abstract Advertising" },
   {
     k: "p",
-    t: 'Abstract claims about "future-proofing careers" rarely convert skeptical audiences. Seeing peers — children from similar backgrounds and age groups — actively running code, creating interactive projects, or solving practical problems delivers undeniable social proof. It reframes technical mastery from an unattainable luxury into a tangible, achievable reality.',
+    t: 'Abstract claims about "future-proofing careers" rarely convert skeptical audiences. Seeing peers, children from similar backgrounds and age groups, actively running code, creating interactive projects, or solving practical problems delivers undeniable social proof. It reframes technical mastery from an unattainable luxury into a tangible, achievable reality.',
   },
   { k: "h3", t: "2. Capitalizing on High-Intent Touchpoints (PTA & School Events)" },
   {
     k: "p",
-    t: "Rather than attempting to build new marketing channels from scratch, leveraging existing institutional rhythms — such as Parent-Teacher Association (PTA) meetings and prize-giving days — places the demonstration directly within an environment where parental focus on educational progress is already heightened.",
+    t: "Rather than attempting to build new marketing channels from scratch, leveraging existing institutional rhythms, such as Parent-Teacher Association (PTA) meetings and prize-giving days, places the demonstration directly within an environment where parental focus on educational progress is already heightened.",
   },
   { k: "h3", t: '3. Constructive "FOMO" as an Educational Catalyst' },
   {
@@ -434,7 +434,7 @@ export const VALUE_GAP_CONTENT: Item[] = [
     k: "ul",
     items: [
       "Structure 5-to-10-minute live demonstrations during community gatherings.",
-      "Highlight students building simple, functional tools — for example, local language learning apps, automated garden watering triggers, or basic websites for community businesses.",
+      "Highlight students building simple, functional tools, for example, local language learning apps, automated garden watering triggers, or basic websites for community businesses.",
     ],
   },
   { k: "h3", t: "2. Demystified Call to Action (The Accessibility Stage)" },
@@ -456,7 +456,7 @@ export const VALUE_GAP_CONTENT: Item[] = [
   { k: "h2", t: "Conclusion" },
   {
     k: "p",
-    t: "Changing long-held perceptions about technology education does not require aggressive sales pitches; it requires context-aware visibility. By embedding tangible student demonstrations into trusted community spaces, Nextwave Infotech highlights a pragmatic model for bridging the digital divide — one parent, one demonstration, and one milestone at a time.",
+    t: "Changing long-held perceptions about technology education does not require aggressive sales pitches; it requires context-aware visibility. By embedding tangible student demonstrations into trusted community spaces, Nextwave Infotech highlights a pragmatic model for bridging the digital divide, one parent, one demonstration, and one milestone at a time.",
   },
   {
     k: "p",
@@ -471,7 +471,7 @@ export const VALUE_GAP_ARTICLE: NewsArticle = {
     'Bridging the Value Gap: Reframing Tech Education from "Luxury" to Necessity in Emerging Communities',
   slug: VALUE_GAP_SLUG,
   excerpt:
-    "A recent executive Q&A with Nextwave Infotech's Head of Marketing, Amina Samari, explores why many families in emerging communities still treat tech education as a luxury — and outlines a community-anchored, social-proof-driven framework for shifting that perception.",
+    "A recent executive Q&A with Nextwave Infotech's Head of Marketing, Amina Samari, explores why many families in emerging communities still treat tech education as a luxury, and outlines a community-anchored, social-proof-driven framework for shifting that perception.",
   category: "Perspectives",
   publishedAt: "2026-10-19T00:00:00Z",
   image: null,
@@ -493,7 +493,7 @@ const POLICY_CONTENT: Item[] = [
   { k: "h2", t: "The Current Landscape: Ambition Meets Reality" },
   {
     k: "p",
-    t: "Nigeria stands at a pivotal crossroads in the digital revolution. The Federal Government has laid ambitious groundwork through forward-thinking frameworks such as the National Digital Economy Policy and Strategy (NDEPS 2020–2030) and the National EdTech Strategy (2026–2030). These frameworks champion digital skills development, broadband expansion, and emerging technology adoption.",
+    t: "Nigeria stands at a pivotal crossroads in the digital revolution. The Federal Government has laid ambitious groundwork through forward-thinking frameworks such as the National Digital Economy Policy and Strategy (NDEPS 2020-2030) and the National EdTech Strategy (2026-2030). These frameworks champion digital skills development, broadband expansion, and emerging technology adoption.",
   },
   {
     k: "p",
@@ -517,7 +517,7 @@ const POLICY_CONTENT: Item[] = [
     items: [
       "**Theoretical vs. Applied Curriculum:** Most public school syllabi remain anchored in outdated, theoretical ICT concepts rather than practical digital literacy, prompt engineering, data fluency, or basic AI fundamentals.",
       "**The Teacher Training Deficit:** Digital literacy initiatives frequently focus on student outcomes while neglecting comprehensive educator upskilling, leaving teachers ill-equipped to facilitate tech-driven instruction.",
-      "**Overreliance on On-Grid Infrastructure:** Centralized digital initiatives often fail because they assume stable electricity and high-speed broadband — resources absent in vast swathes of rural Nigeria.",
+      "**Overreliance on On-Grid Infrastructure:** Centralized digital initiatives often fail because they assume stable electricity and high-speed broadband, resources absent in vast swathes of rural Nigeria.",
     ],
   },
   { k: "h2", t: "Perspective from the Frontlines" },
@@ -535,7 +535,7 @@ const POLICY_CONTENT: Item[] = [
   },
   {
     k: "quote",
-    t: "To bridge this gap, policy must transition from paper to practical infrastructure. We must mandate the integration of applied digital literacy — including basic AI principles, prompt engineering, and cybersecurity awareness — directly into the foundational curriculum of primary and secondary schools.",
+    t: "To bridge this gap, policy must transition from paper to practical infrastructure. We must mandate the integration of applied digital literacy, including basic AI principles, prompt engineering, and cybersecurity awareness, directly into the foundational curriculum of primary and secondary schools.",
   },
   {
     k: "quote",

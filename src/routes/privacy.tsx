@@ -9,13 +9,13 @@ import { SITE } from "@/lib/site";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy — Nextwave Infotech" },
+      { title: "Privacy Policy, Nextwave Infotech" },
       {
         name: "description",
         content:
           "How Nextwave Infotech collects, uses, stores and protects personal data, including the data of learners under 18, under the Nigeria Data Protection Act.",
       },
-      { property: "og:title", content: "Privacy Policy — Nextwave Infotech" },
+      { property: "og:title", content: "Privacy Policy, Nextwave Infotech" },
       {
         property: "og:description",
         content: "How Nextwave collects, uses and protects your personal data.",
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/privacy")({
       { property: "og:url", content: "https://nextwave.com.ng/privacy" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Privacy Policy — Nextwave Infotech" },
+      { name: "twitter:title", content: "Privacy Policy, Nextwave Infotech" },
       {
         name: "twitter:description",
         content: "How Nextwave collects, uses and protects your personal data.",

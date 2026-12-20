@@ -37,7 +37,7 @@ export function LgaRanking({ data }: { data: LgaAverage[] }) {
             </>
           ) : (
             <span className="flex-1 text-xs text-muted-foreground">
-              Not shown yet — needs at least 5 schools for privacy (currently {l.schools}).
+              Not shown yet, needs at least 5 schools for privacy (currently {l.schools}).
             </span>
           )}
         </div>

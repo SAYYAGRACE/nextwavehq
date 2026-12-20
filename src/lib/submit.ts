@@ -11,7 +11,7 @@ type SubmissionInput = {
   schoolName?: string;
   lga?: string;
   consent?: boolean;
-  /** Honeypot — must stay empty. Bots that fill it are rejected server-side. */
+  /** Honeypot, must stay empty. Bots that fill it are rejected server-side. */
   website?: string;
   /** Milliseconds between form render and submit; used as a lightweight bot signal. */
   elapsedMs?: number;

@@ -39,14 +39,14 @@ export function KeyTakeaways({
           value: `${Math.round(strongest.percent)}%`,
           label: `Strongest pillar: ${strongest.label}`,
         }
-      : { icon: Layers, value: "—", label: "No pillar data yet" },
+      : { icon: Layers, value: ", ", label: "No pillar data yet" },
     weakest
       ? {
           icon: Lightbulb,
           value: `${Math.round(weakest.percent)}%`,
           label: `Biggest gap: ${weakest.label}`,
         }
-      : { icon: Lightbulb, value: "—", label: "No pillar data yet" },
+      : { icon: Lightbulb, value: ", ", label: "No pillar data yet" },
     {
       icon: Zap,
       value: `${stats.powerReliablePct}%`,
@@ -84,8 +84,8 @@ export function HowToRead() {
   const points: { icon: LucideIcon; title: string; text: string }[] = [
     {
       icon: Scale,
-      title: "Scored 0–100",
-      text: "Six weighted pillars, each scored 0–4 on written descriptors, add up to a total out of 100.",
+      title: "Scored 0-100",
+      text: "Six weighted pillars, each scored 0-4 on written descriptors, add up to a total out of 100.",
     },
     {
       icon: Layers,
@@ -155,7 +155,7 @@ export function SampleLimitations({
       <ul className="mt-5 grid gap-3 text-sm text-muted-foreground sm:grid-cols-2">
         <li className="flex gap-2.5">
           <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-glow/70" />
-          {stats.schoolsAssessed} schools across {stats.lgasCovered} LGAs are published so far —
+          {stats.schoolsAssessed} schools across {stats.lgasCovered} LGAs are published so far , 
           this is an emerging, not exhaustive, picture of Kaduna State.
         </li>
         <li className="flex gap-2.5">
@@ -173,7 +173,7 @@ export function SampleLimitations({
         </li>
         <li className="flex gap-2.5">
           <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-glow/70" />
-          Student capability is sampled and reported only as an aggregate — never individual results
+          Student capability is sampled and reported only as an aggregate, never individual results
           or identifiable photos.
         </li>
       </ul>

@@ -153,7 +153,7 @@ export function validateIndicator(s: IndicatorScore): ScoreValidationIssue[] {
     issues.push({
       indicatorKey,
       code: "unreconciled",
-      message: "Assessors differ by more than 1 point — add a reconciliation note.",
+      message: "Assessors differ by more than 1 point, add a reconciliation note.",
     });
   }
   return issues;

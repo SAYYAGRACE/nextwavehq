@@ -16,13 +16,13 @@ import {
 export const Route = createFileRoute("/readiness/methodology")({
   head: () => ({
     meta: [
-      { title: "NTRI Methodology — How We Score Schools | Nextwave" },
+      { title: "NTRI Methodology, How We Score Schools | Nextwave" },
       {
         name: "description",
         content:
           "The full NTRI method: six pillars, indicator weights, the 0-4 scale, evidence types and caps, tier thresholds, the two-assessor process, review windows and data privacy.",
       },
-      { property: "og:title", content: "NTRI Methodology — How We Score Schools" },
+      { property: "og:title", content: "NTRI Methodology, How We Score Schools" },
       {
         property: "og:description",
         content: "The full, transparent method behind the Nextwave School Tech Readiness Index.",
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/readiness/methodology")({
       { property: "og:url", content: "https://nextwave.com.ng/readiness/methodology" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "NTRI Methodology — How We Score Schools" },
+      { name: "twitter:title", content: "NTRI Methodology, How We Score Schools" },
       {
         name: "twitter:description",
         content: "The full, transparent method behind the Nextwave School Tech Readiness Index.",
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/readiness/methodology")({
 const FAQS = [
   {
     q: "Why are schools graded?",
-    a: "A grade turns a vague question — is a school ready for technology? — into something specific and comparable. It helps schools see their own gaps, helps partners target support, and tracks whether things are improving over time. It is a growth tool, not a verdict.",
+    a: "A grade turns a vague question, is a school ready for technology?, into something specific and comparable. It helps schools see their own gaps, helps partners target support, and tracks whether things are improving over time. It is a growth tool, not a verdict.",
   },
   {
     q: "Can a school opt out?",
@@ -240,7 +240,7 @@ function MethodologyPage() {
                       {t.label}
                     </span>
                     <div className="mt-3 text-2xl font-bold text-white">
-                      {t.min}–{t.max}
+                      {t.min}-{t.max}
                     </div>
                     <p className="mt-1 text-xs text-muted-foreground">{t.blurb}</p>
                   </div>
@@ -337,7 +337,7 @@ function MethodologyPage() {
               </div>
               <p className="mt-4 text-xs text-muted-foreground">
                 Rubrics are versioned. When the framework changes, previous assessments keep the
-                version they were scored under — old scores are never rewritten.
+                version they were scored under, old scores are never rewritten.
               </p>
             </section>
           </Reveal>

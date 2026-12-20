@@ -46,7 +46,7 @@ const renderers: Record<EmailType, Renderer> = {
     const text = [
       greeting(data),
       "",
-      `Nextwave Infotech is compiling the Nextwave School Tech Readiness Index (NTRI) — an independent picture of technology readiness across schools in Northern Nigeria. We would like to include ${name}.`,
+      `Nextwave Infotech is compiling the Nextwave School Tech Readiness Index (NTRI), an independent picture of technology readiness across schools in Northern Nigeria. We would like to include ${name}.`,
       "",
       "We look at power, devices and labs, connectivity, curriculum and teachers, student capability, and leadership. We never collect student names or individual student results, and no school is ranked or publicly shamed.",
       "",
@@ -65,7 +65,7 @@ const renderers: Record<EmailType, Renderer> = {
         [
           p(greeting(data)),
           p(
-            `Nextwave Infotech is compiling the <strong>Nextwave School Tech Readiness Index (NTRI)</strong> — an independent picture of technology readiness across schools in Northern Nigeria. We would like to include ${name}.`,
+            `Nextwave Infotech is compiling the <strong>Nextwave School Tech Readiness Index (NTRI)</strong>, an independent picture of technology readiness across schools in Northern Nigeria. We would like to include ${name}.`,
           ),
           p(
             "We look at power, devices and labs, connectivity, curriculum and teachers, student capability, and leadership. We never collect student names or individual student results, and no school is ranked or publicly shamed.",
@@ -201,7 +201,7 @@ const renderers: Record<EmailType, Renderer> = {
     const text = [
       greeting(data),
       "",
-      `Thank you — ${name}'s tech readiness profile is now published on the Nextwave School Tech Readiness Index.`,
+      `Thank you, ${name}'s tech readiness profile is now published on the Nextwave School Tech Readiness Index.`,
       "",
       "You can view it here at any time, and you can ask us to correct or update it whenever something changes:",
       url,
@@ -216,7 +216,7 @@ const renderers: Record<EmailType, Renderer> = {
         [
           p(greeting(data)),
           p(
-            `Thank you — ${name}'s tech readiness profile is now published on the Nextwave School Tech Readiness Index.`,
+            `Thank you, ${name}'s tech readiness profile is now published on the Nextwave School Tech Readiness Index.`,
           ),
           p(
             "You can view it here at any time, and you can ask us to correct or update it whenever something changes.",

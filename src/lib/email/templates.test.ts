@@ -10,7 +10,7 @@ const DATA = {
   adminUrl: "https://nextwave.com.ng/admin/emails",
   deadline: "20 October 2026",
   daysRemaining: 2,
-  assessmentTitle: "Sardauna Model Primary School — 2026 assessment",
+  assessmentTitle: "Sardauna Model Primary School, 2026 assessment",
   assessorName: "Musa",
   submittedBy: "Musa (assessor)",
   correctionMessage: "We now have a second computer lab.",

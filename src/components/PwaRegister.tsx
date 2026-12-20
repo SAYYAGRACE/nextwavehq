@@ -25,7 +25,7 @@ export function PwaRegister() {
         });
         registration.update().catch(() => {});
       } catch {
-        /* ignore — PWA is an enhancement, the site works without it */
+        /* ignore, PWA is an enhancement, the site works without it */
       }
     };
 

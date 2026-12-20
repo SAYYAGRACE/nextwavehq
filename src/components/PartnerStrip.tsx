@@ -32,7 +32,7 @@ export function PartnerStrip() {
           </span>
         </div>
         <p className="mt-8 text-xs text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-          Nextwave operates from Kaduna — with the approval of schools and active participation of
+          Nextwave operates from Kaduna, with the approval of schools and active participation of
           industry partners across Northern Nigeria.
         </p>
       </div>

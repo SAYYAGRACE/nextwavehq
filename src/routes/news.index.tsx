@@ -15,13 +15,13 @@ export const Route = createFileRoute("/news/")({
   }),
   head: () => ({
     meta: [
-      { title: "News & Updates — Nextwave" },
+      { title: "News & Updates, Nextwave" },
       {
         name: "description",
         content:
-          "Latest news, updates and press from Nextwave Infotech — the bootcamp, NerdHaven, and the deep-tech movement across Northern Nigeria.",
+          "Latest news, updates and press from Nextwave Infotech, the bootcamp, NerdHaven, and the deep-tech movement across Northern Nigeria.",
       },
-      { property: "og:title", content: "News & Updates — Nextwave" },
+      { property: "og:title", content: "News & Updates, Nextwave" },
       {
         property: "og:description",
         content: "Updates from the movement: bootcamp, NerdHaven, and partnerships.",
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/news/")({
       { property: "og:url", content: "https://nextwave.com.ng/news" },
       { property: "og:image", content: "https://nextwave.com.ng/og.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "News & Updates — Nextwave" },
+      { name: "twitter:title", content: "News & Updates, Nextwave" },
       {
         name: "twitter:description",
         content: "Updates from the movement: bootcamp, NerdHaven, and partnerships.",
@@ -76,7 +76,7 @@ function NewsIndexPage() {
                 <h2 className="mt-6 text-2xl font-bold text-white">News is landing soon.</h2>
                 <p className="mx-auto mt-3 max-w-md text-muted-foreground leading-relaxed">
                   Stories from the classroom, cohort milestones and partnership announcements are
-                  being prepared. Check back shortly — or get them as they land.
+                  being prepared. Check back shortly, or get them as they land.
                 </p>
                 <Link
                   to="/contact"

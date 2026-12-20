@@ -3,8 +3,8 @@ type AuroraProps = {
 };
 
 /**
- * A single, calm ambient wash. Kept deliberately restrained — one soft gradient
- * instead of stacked blur orbs — so it reads as depth, not decoration.
+ * A single, calm ambient wash. Kept deliberately restrained, one soft gradient
+ * instead of stacked blur orbs, so it reads as depth, not decoration.
  */
 export function Aurora({ className = "" }: AuroraProps) {
   return (

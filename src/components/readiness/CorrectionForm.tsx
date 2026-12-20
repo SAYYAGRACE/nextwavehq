@@ -46,7 +46,7 @@ export function CorrectionForm({ schoolName }: { schoolName?: string }) {
     return (
       <div className="rounded-2xl border border-brand-purple/40 bg-brand-purple/10 p-5 text-sm text-white">
         <CheckCircle2 className="mb-2 h-5 w-5 text-brand-glow" />
-        Thank you — your correction has been received. We review every submission.
+        Thank you, your correction has been received. We review every submission.
       </div>
     );
   }
