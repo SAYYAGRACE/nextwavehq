@@ -94,6 +94,17 @@ export function SiteFooter() {
                   {SITE.email}
                 </a>
               </li>
+              {SITE.phone.display !== "TBD — add WhatsApp/phone" && (
+                <li>
+                  <a
+                    href={`tel:${SITE.phone.whatsapp}`}
+                    className="group inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-white transition-colors"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5 text-brand-glow/70 group-hover:text-brand-glow" />
+                    {SITE.phone.display}
+                  </a>
+                </li>
+              )}
             </ul>
             <p className="mt-4 text-xs text-muted-foreground leading-relaxed">
               {SITE.location.full}

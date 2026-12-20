@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SectionEyebrow } from "@/components/SectionEyebrow";
@@ -7,7 +7,7 @@ import { SpotlightCard } from "@/components/SpotlightCard";
 import { TiltCard } from "@/components/TiltCard";
 import { Aurora } from "@/components/Aurora";
 import { KineticText } from "@/components/KineticText";
-import { BrainCircuit, Building2, Compass, MapPin, Scale } from "lucide-react";
+import { ArrowRight, BrainCircuit, Building2, Compass, MapPin, Scale } from "lucide-react";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -177,6 +177,28 @@ function AboutPage() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal delay={120}>
+            <div className="mt-16 flex flex-col sm:flex-row items-center justify-between gap-5 rounded-3xl border border-hairline bg-white/[0.02] p-8 sm:p-10 relative overflow-hidden">
+              <div>
+                <h3 className="text-xl sm:text-2xl font-semibold text-white">
+                  Want to be part of the movement?
+                </h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed max-w-lg">
+                  Partner with us, volunteer, or bring the Nextwave Bootcamp to your school or
+                  organisation.
+                </p>
+              </div>
+              <Link
+                to="/contact"
+                className="group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium text-white transition-[filter] hover:brightness-110 whitespace-nowrap"
+                style={{ background: "var(--gradient-brand)", boxShadow: "var(--shadow-glow)" }}
+              >
+                Get in touch
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </Link>
+            </div>
+          </Reveal>
         </div>
       </main>
       <SiteFooter />
