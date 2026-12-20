@@ -424,10 +424,10 @@ function FocusAreas() {
 }
 
 const STATS = [
-  { value: SITE.metrics.learners, suffix: "+", label: "Learners reached" },
-  { value: SITE.metrics.schools, suffix: "+", label: "Partner schools" },
-  { value: SITE.metrics.partners, suffix: "+", label: "Industry partners" },
-  { value: SITE.metrics.mentors, suffix: "+", label: "Mentors & instructors" },
+  { value: 300, suffix: "+", label: "Learners reached" },
+  { value: 15, suffix: "+", label: "Partner schools" },
+  { value: 8, suffix: "+", label: "Industry partners" },
+  { value: 20, suffix: "+", label: "Mentors & instructors" },
 ];
 
 function StatsBand() {

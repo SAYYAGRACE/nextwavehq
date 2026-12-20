@@ -254,23 +254,9 @@ function ContactPage() {
                         <div className="text-[10px] tracking-widest uppercase text-muted-foreground">
                           Phone / WhatsApp
                         </div>
-                        <a
-                          href={`tel:${SITE.phone.whatsapp}`}
-                          className="mt-1 block text-sm text-white break-words hover:text-brand-glow transition-colors"
-                        >
+                        <div className="mt-1 text-sm text-white break-words">
                           {SITE.phone.display}
-                        </a>
-                        {SITE.phone.whatsapp && (
-                          <a
-                            href={`https://wa.me/${SITE.phone.whatsapp.replace(/\D/g, "")}`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="mt-2 inline-flex items-center gap-1.5 text-xs text-brand-glow hover:text-white transition-colors"
-                          >
-                            <MessageCircle className="h-3 w-3" />
-                            Chat on WhatsApp
-                          </a>
-                        )}
+                        </div>
                       </div>
                     </div>
                   </SpotlightCard>
